@@ -18,8 +18,8 @@ export default function Navbar() {
             </Link>
           </li>
           <li>
-            <Link href="/services" className="hover:text-blue-600">
-              Services
+            <Link href="/about/location" className="hover:text-blue-600">
+              Location
             </Link>
           </li>
           <li>
