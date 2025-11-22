@@ -17,7 +17,9 @@ export default function GoBackButton({ fallback = "/" }) {
     <button
       onClick={handleBack}
       disabled={isHome}
-      className={`text-sm ${isHome ? "text-gray-400" : "text-blue-600 hover:underline"}`}
+      className={`text-sm ${
+        isHome ? "text-gray-400" : "text-blue-600 hover:underline"
+      }`}
     >
       ← Go Back
     </button>

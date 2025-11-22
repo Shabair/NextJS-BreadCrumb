@@ -2,7 +2,7 @@ import "./globals.css";
 import Navbar from "@/components/Layout/Navbar";
 import Footer from "@/components/Layout/Footer";
 import Breadcrumb from "@/components/Layout/Breadcrumb";
-import GoBackButton from "@/components/GoBackButton"
+import GoBackButton from "@/components/GoBackButton";
 
 export const metadata = {
   title: "Home | MyWebsite",
@@ -16,7 +16,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className="bg-gray-50 text-gray-900 bg-white">
+      <body className="bg-gray-50 text-gray-900">
         {/* Breadcrumb */}
         <Navbar />
         <div className="max-w-7xl mx-auto px-6 py-10">
@@ -25,7 +25,6 @@ export default function RootLayout({
           <Breadcrumb />
 
           <main className="min-h-screen">{children}</main>
-          
         </div>
         <Footer />
       </body>
