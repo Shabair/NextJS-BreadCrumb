@@ -13,12 +13,12 @@ export default function Navbar() {
             </Link>
           </li>
           <li>
-            <Link href="/about" className="hover:text-blue-600">
+            <Link href="/about-us" className="hover:text-blue-600">
               About
             </Link>
           </li>
           <li>
-            <Link href="/about/location" className="hover:text-blue-600">
+            <Link href="/about-us/location" className="hover:text-blue-600">
               Location
             </Link>
           </li>
